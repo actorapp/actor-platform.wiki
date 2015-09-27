@@ -19,6 +19,7 @@ postgres is installed and ready for use now. in order to connect to postgres do 
 <br /><br />
 
 _now lets install Sbt_
+<br /><br />
 ```echo "deb https://dl.bintray.com/sbt/debian /" | sudo tee -a /etc/apt/sources.list.d/sbt.list```
 ```sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 642AC823```
 ```sudo apt-get update```
