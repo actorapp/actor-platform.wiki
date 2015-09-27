@@ -1,4 +1,4 @@
-**Ubuntu 14.04**
+# Building With Ubuntu 14.04
 <br /><br />
 In order to install actor server on ubuntu 14.04 you will need to have oracle java 8 (JDK 8 ) , Postgres 9.4 or later , Sbt(scala sbt). Lets get started now :).
 <br />
