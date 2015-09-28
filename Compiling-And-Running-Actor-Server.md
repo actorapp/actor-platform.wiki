@@ -4,7 +4,7 @@ Assuming you have installed all the necessary prerequisites, if not please see t
 git clone https://github.com/actorapp/actor-platform.git
 ```
 ## Compiling Debian Sources
-Compiling debian sources is a great way to use the server , since actor will start a service. and you dont need to manually start it. To archive this do the following
+Compiling debian sources is a great way to use the server , since actor will start a service automatically. and you dont need to manually start it. To archive this do the following
 ```
 cd actor-platform/actor-server/
 sbt debian:packageBin
