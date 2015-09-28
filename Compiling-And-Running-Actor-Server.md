@@ -26,3 +26,4 @@ In any case to start the service do this
 ```
 sudo service actor restart
 ```
+## Compiling From Sources
