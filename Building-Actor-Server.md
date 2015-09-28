@@ -34,4 +34,4 @@ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 642AC823
 sudo apt-get update
 sudo apt-get install sbt
 ```
-Thats it. you can now clone actor-server and compile
+Thats it. you can now proceed to compiling. (view next page)
