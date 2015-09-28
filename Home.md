@@ -22,7 +22,8 @@ sudo apt-get install postgresql postgresql-contrib
 ``` 
 _postgres is installed and ready for use now. in order to connect to postgres do this_
  ``` 
-sudo su - postgres then psql 
+sudo su - postgres
+psql
 ``` 
 
  _now lets install sbt_
